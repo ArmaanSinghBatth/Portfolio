@@ -80,7 +80,7 @@ const Sidebar = ({ activeSection, isMobileMenuOpen, setIsMobileMenuOpen }) => {
             <h1 className="text-2xl font-bold mb-6">My Portfolio</h1>
             <div className="w-32 h-32 mx-auto mb-4 rounded-full border-8 border-[#282f37] overflow-hidden bg-gray-800">
               <img 
-                src="images/profile.jpg" 
+                src="/images/profile.jpg" 
                 alt="Armaan Singh" 
                 className="w-full h-full object-cover"
                 onError={(e) => e.target.src = 'https://via.placeholder.com/200'}
@@ -274,7 +274,7 @@ export default function App() {
         <section 
           id="Home" 
           className="relative h-screen flex flex-col justify-center items-center lg:items-start lg:px-20 text-white  bg-cover bg-center overflow-hidden"
-          style={{ backgroundImage: "linear-gradient(rgba(5, 13, 24, 0.4), rgba(5, 13, 24, 0.4)), url('images/hero-section1.jpg')" }}
+          style={{ backgroundImage: "linear-gradient(rgba(5, 13, 24, 0.4), rgba(5, 13, 24, 0.4)), url('/images/hero-section1.jpg')" }}
         >
           <div className="z-10 text-center lg:text-left animate-in fade-in zoom-in-95 duration-1000 px-6">
             <h1 className="text-6xl lg:text-8xl font-bold mb-8 tracking-tight drop-shadow-lg">Armaan Singh</h1>
@@ -308,7 +308,7 @@ export default function App() {
                 <div className="relative group">
                    <div className="absolute -inset-4 bg-blue-500/10 rounded-2xl blur-xl group-hover:bg-blue-500/20 transition-all duration-500"></div>
                    <img 
-                    src="images/about-img.jpg" 
+                    src="/images/about-img.jpg" 
                     alt="Armaan Singh" 
                     className="relative rounded-2xl shadow-2xl w-full object-cover aspect-[4/5] hover:scale-[1.02] transition-transform duration-500 grayscale-[20%] hover:grayscale-0"
                     onError={(e) => e.target.src = 'https://via.placeholder.com/500x600'}
@@ -436,19 +436,19 @@ export default function App() {
               <ProjectCard 
                 title="Safe Data" 
                 category="Cybersecurity" 
-                img="images/safe-data.png" 
+                img="/images/safe-data.png" 
                 desc="An advanced image steganography tool for securely embedding sensitive data within digital images." 
               />
               <ProjectCard 
                 title="Fin AI" 
                 category="Cloud & AI" 
-                img="images/fin-ai.png" 
+                img="/images/fin-ai.png" 
                 desc="A comprehensive cloud-based AI finance assistant system providing intelligent insights." 
               />
               <ProjectCard 
                 title="News Website" 
                 category="Web Development" 
-                img="images/news-web.png" 
+                img="/images/news-web.png" 
                 desc="Responsive news platform designed for seamless content delivery and real-time updates." 
               />
               <ProjectCard 
@@ -460,7 +460,7 @@ export default function App() {
               <ProjectCard 
                 title="Local OPD" 
                 category="Healthcare Tech" 
-                img="images/opd.png" 
+                img="/images/opd.png" 
                 desc="Clinic management system for streamlining department operations and patient booking." 
               />
             </div>
@@ -499,13 +499,13 @@ export default function App() {
                 quote="A proactive developer who picks up new stacks remarkably fast. His contributions to our MERN platform at RG Startup directly improved API performance."
                 author="Lakshay Kumar"
                 role="Lead Developer, RG Startup"
-                img="images/lakshay.png"
+                img="/images/lakshay.png"
               />
               <TestimonialCard 
                 quote="Working with Armaan on AI and cloud computing projects during college was smooth and productive. He brings clarity, technical depth, and practical implementation skills."
                 author="Dr. Harvinder Singh"
                 role="Associate Professor, Amity University"
-                img="images/harvinder.png"
+                img="/images/harvinder.png"
               />
             </div>
           </div>
